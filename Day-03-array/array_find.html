@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Find</title>
+</head>
+
+<body>
+    <h1 id="before"></h1>
+    <h1 id="final"></h1>
+    <script>
+        // let marks = [45, 35, 85, 95, 90, 25];
+        // console.log(marks);
+        // document.getElementById("before").innerText="Before Find : " + marks;
+
+        // let result = marks.find(function(value){
+        //     return value >=50;
+        // });
+        // console.log(result);
+        // document.getElementById("final").innerText="After Find : " + result;
+        let users = [
+            "Jeel",
+            "Rahul",
+            "Amit"
+        ];
+
+        console.log(users);
+        document.getElementById("before").innerText="Before Find User : " + users;
+
+        let result = users.find(function(value){
+            return value == "Jeel";
+        });
+        console.log(result);
+        document.getElementById("final").innerText="After Find user : " + result;
+
+    </script>
+</body>
+
+</html>

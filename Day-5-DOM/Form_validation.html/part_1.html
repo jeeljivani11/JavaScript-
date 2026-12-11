@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form validation </title>
+    <style>
+        /* .nameError {
+            color: red;
+        }
+
+        .emailError {
+            color: red;
+        } */
+    </style>
+</head>
+
+<body>
+    <!-- Cover up this all topis
+     ✅ Form
+✅ submit Event
+✅ event Object
+✅ preventDefault()
+✅ .value
+✅ if / else
+✅ Empty Validation
+✅ Error Message
+✅ Error Color
+✅ Success Message -->
+    <h1>Student Registration</h1>
+    <form id="form">
+
+        Name <input type="text" id="name">
+        <small id="nameError"></small>
+        <br>
+        <br>
+        Email <input type="email" id="email">
+        <small id="emailError"></small>
+        <br>
+        <br>
+        <button type="submit">Submit</button>
+
+        <script>
+            let form = document.getElementById("form");
+            let name = document.getElementById("name");
+            let email = document.getElementById("email");
+            let nameError = document.getElementById("nameError");
+            let emailError = document.getElementById("emailError");
+
+            
+
+            form.addEventListener("submit", function (event) {
+                event.preventDefault();
+
+                if (name.value == "") {
+                    nameError.innerText = "Name is Required";
+                    nameError.style.color = "red";
+                    
+                    
+                } else {
+                    
+                    nameError.innerText = "Good Name";
+                    nameError.style.color = "green";
+
+
+                }
+
+                if (email.value == "") {
+
+                    emailError.innerText = "Email is Required";
+                    emailError.style.color = "red";
+                }
+                else {
+                    
+                    emailError.innerText = "Goods Look";
+                    emailError.style.color = "green";
+
+                }
+
+            });
+        </script>
+    </form>
+</body>
+
+</html>

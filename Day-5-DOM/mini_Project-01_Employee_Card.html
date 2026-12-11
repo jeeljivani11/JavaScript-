@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee_Card</title>
+</head>
+<body>
+    <h1>Employee_Card</h1>
+    Employee Name : <input type="text" id="Employeename" placeholder="enter name">
+    <br><br>
+    Employee ID : <input type="text" id="Employeeid" placeholder="enter id">
+    <br><br>
+    Department : <input type="text" id="Department" placeholder=" enter Department">
+    <br><br>
+    Salary : <input type="text" id="Salary" placeholder="enter Salary">
+    <br><br>
+    <button onclick="show()">Submit</button> 
+
+    <fieldset>
+        <legend>Employee Details</legend>
+        <h1 id="ename"></h1>
+        <h1 id="eid"></h1>
+        <h1 id="edp"></h1>
+    </fieldset>
+
+    <script>
+        function show(){
+            let name = document.getElementById("Employeename").value;
+            let id1 = document.getElementById("Employeeid").value;
+            let dp = document.getElementById("Department").value;
+            let sl = document.getElementById("Salary").value;
+            
+            document.getElementById("ename").innerText="Employee name : " + name ;
+            document.getElementById("eid").innerText="Employee id : " + id1 ;
+            document.getElementById("edp").innerText="Employee Department : " + dp ;
+            document.getElementById("esl").innerText="Employee Salary : " + sl ;
+        }
+    </script>
+
+</body>
+</html>

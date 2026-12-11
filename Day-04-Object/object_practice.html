@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>object practice</title>
+</head>
+
+<body>
+
+    <script>
+        let employee = {
+
+            id: 101,
+            name: "Jeel",
+            department: "IT",
+            salary: 35000,
+
+        };
+
+        console.log(employee);
+        console.log(employee.id);
+        console.log(employee.name);
+        console.log(employee.department);
+        console.log(employee.salary);
+
+        employee.salary = 40000;
+        console.log(employee.salary);
+
+        employee.city = "Rajkot";
+        console.log(employee.city);
+
+        delete employee.department;
+        console.log(employee);
+
+        for (let key in employee) {
+            console.log(key + ":" + employee[key]);
+        }
+
+        console.log(Object.keys(employee));
+        console.log(Object.values(employee));
+        console.log(Object.entries(employee));
+
+        let user = {
+            name: "Jeel",
+            department: "IT",
+            show: function () {
+                console.log(user);
+            }
+        }
+        user.show();
+
+        let abc = {
+            Name: "Jeel",
+            address: {
+                city: "Rajkot",
+                pincode: 360450
+            }
+        }
+        console.log(abc);
+
+        let arr = [
+            {
+                id: 1
+            },
+            {
+                id: 2
+            }
+        ]
+        console.log(arr[0]);
+        console.log(arr[1]);
+
+        let product = {
+
+            id: 1,
+            name: "Laptop",
+            price: 50000,
+            stock: 20
+
+        };
+
+        let {id,name,price,stock} = product;
+        console.log(product);
+    </script>
+</body>
+
+</html>

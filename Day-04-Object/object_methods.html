@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object Methods</title>
+</head>
+
+<body>
+    <h1 id="in"></h1>
+    <h1 id="in1"></h1>
+    <script>
+        let user = {
+            name: "Jeel ",
+            age: 21,
+            show: function () {
+                console.log("Hello ," + this.name + this.age)
+            }
+        }
+        user.show();
+
+        let employee = {
+
+            name: "Jeel",
+
+            salary: 25000,
+            info:function(){
+                console.log("Employee Name : " + this.name);
+                console.log("Employee salary : " + this.salary);
+                document.getElementById("in").innerText="Employee Name : " + this.name;
+                document.getElementById("in1").innerText="Employee salary : " + this.salary;
+            }
+        }
+        employee.info();
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object Update</title>
+</head>
+
+<body>
+    <!-- Objectની અંદર રહેલી જૂની Value બદલીને નવી Value મૂકવી તેને Object Update કહે છે. -->
+    <script>
+        let name = {
+            name: "Jeel",
+            age: 21
+        };
+        console.log(name);
+        name.age = 20;
+        console.log(name);
+        name["age"] = 25;
+        console.log(name);
+
+        let user = {
+
+            name: "Jeel",
+            email: "jeel@gmail.com"
+
+        };
+        console.log(user);
+        user.name="Jeel Patel";
+        user["email"]="Jeelpatel@gmail.com";
+        console.log(user);
+    </script>
+</body>
+
+</html>

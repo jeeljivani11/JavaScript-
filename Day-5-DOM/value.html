@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>values</title>
+</head>
+<body>
+    <!-- value નો ઉપયોગ <input>, <textarea>, <select> જેવા Form Elementsમાંથી Value લેવા (Get) અને Value બદલવા (Set) માટે થાય છે. -->
+    <input type="text" id="username" value="Jeel">
+    <input type="text" id="username1" >
+    <script>
+        let user = document.getElementById("username").value;
+        console.log(user);
+
+        document.getElementById("username1").value="Jivani";
+// 📌 યાદ રાખવાનો Rule
+
+// 1️⃣ જો .value સાથે લખ્યું હોય
+
+// let x = document.getElementById("a").value;
+
+// ➡️ તો x માં ફક્ત Inputની Value (String/Text) Store થાય છે.
+// ➡️ તેથી x.value, x.id, x.type વગેરે લખી શકાતા નથી.
+// ➡️ ફક્ત console.log(x); લખવાનું.
+
+// ------------------------------------------------------------
+
+// 2️⃣ જો .value વગર લખ્યું હોય
+
+// let x = document.getElementById("a");
+
+// ➡️ તો x માં આખું Input Element (Object) Store થાય છે.
+// ➡️ તેથી x.value, x.id, x.type, x.name વગેરે Access કરી શકાય.
+// ➡️ ઉદાહરણ:
+//    console.log(x.value);
+//    console.log(x.id);
+//    console.log(x.type);
+    </script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array of object </title>
+</head>
+<body>
+    <script>
+        let user = [
+            {
+                id : 1,
+                name : "Jeel",
+            },
+            {
+                id : 2,
+                name : "JJM"
+            }
+        ]
+        console.log(user[0]);
+        console.log(user[0].name);
+        console.log(user[1]);
+        console.log(user[1].id);
+
+
+        // all user print 
+        for (let i = 0; i < user.length; i++) {
+            console.log( user[i]);
+        }
+        //  all user name 
+        for (let i = 0; i < user.length; i++) {
+            console.log(user[i].name);
+            
+        }
+        //  all user id 
+        for (let i = 0; i < user.length; i++) {
+            console.log(user[i].id);
+            
+        }
+        user.forEach(function(values){
+            console.log(values);
+        });
+        // update 
+        user[0].city="Rajkot";
+        console.log(user[0].city);
+
+        // add object 
+        user.push({
+            id : 3,
+            name :" yashvi ",
+        });
+        console.log(user[2]);
+
+        // remove
+        user.splice(1,1);
+
+        console.log(user);
+    </script>
+</body>
+</html>

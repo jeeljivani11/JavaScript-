@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Include</title>
+</head>
+
+<body>
+    <h1 id="final"></h1>
+    <script>
+
+        // includes() એ ચેક કરે છે કે આપેલી Value Arrayમાં છે કે નહીં.
+        // ✅ હોય તો true
+        // ❌ ન હોય તો false
+
+        let mark = [12, 23, 34, 45, 56, 67];
+        let result = mark.includes(12);
+        // let result = mark.includes(125);
+        console.log(mark.includes(12));
+        document.getElementById("final").innerText = "If include True then Flase : " + result;
+    </script>
+</body>
+
+</html>

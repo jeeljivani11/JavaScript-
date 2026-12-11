@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information Card</title>
+</head>
+<body>
+    
+    <h1> Student Information Card</h1>
+
+    name <input type="text" id="name">
+    <br><br>
+    Course <input type="text" id="course">
+    <br><br>
+    Sem <input type="number" id="sem">
+    <br><br>
+    <button onclick="show()">Submit</button>
+    <br><br>
+    <fieldset>
+        <legend>Details</legend>
+        <h1 id="sname"></h1>
+        <h1 id="scourse"></h1>
+        <h1 id="ssem"></h1>
+    </fieldset>
+
+    <script>
+        function show(){
+            let Studentname = document.getElementById("name").value;
+            let Studentcourse = document.getElementById("course").value;
+            let Studentsem = document.getElementById("sem").value;
+
+            document.getElementById("sname").innerText="Student name : " + Studentname;
+            document.getElementById("scourse").innerText="Student course : " + Studentcourse;
+            document.getElementById("ssem").innerText="Student sem : " + Studentsem;
+        }
+    </script>
+</body>
+</html>

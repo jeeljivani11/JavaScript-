@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object Entries</title>
+</head>
+<body>
+    <!-- Object.entries() Objectની બધી Keys અને Values ને Arrayના રૂપમાં Return કરે છે. -->
+    <script>
+        let user = {
+            name : "Jeel",
+            age : 21,
+            city : "Rajkot"
+        };
+        let result = Object.entries(user);
+        result.forEach(function(values){
+            console.log(values[0] + " : " + values[1] );
+        })
+    </script>
+</body>
+</html>

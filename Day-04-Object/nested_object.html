@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object Nested</title>
+</head>
+
+<body>
+    <script>
+        let user = {
+            name: "Jeel",
+            age: 21,
+            address: {
+                city: "Ahmedabad",
+                state: "Gujarat",
+                pincode: 380001
+            }
+        }
+        console.log(user);
+        console.log(user.address["state"]);
+        console.log(user.address["pincode"]);
+        
+        user.address.city="Rajkot";
+        user.address.county="india";
+        console.log(user.address["city"]);
+        console.log(user.address["county"]);
+        delete user.address["county"];
+        console.log(user.address);
+
+        for(let key in user.address){
+            console.log(key + " : " + user.address[key]);
+        }
+    </script>
+</body>
+
+</html>

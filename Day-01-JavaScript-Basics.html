@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Basics</title>
+</head>
+<body>
+
+    <h1 id="message"></h1>
+    <h3 id="ageMessage"></h3>
+
+    <script>
+
+        // ===========================================
+        // Variables
+        // ===========================================
+
+        let name = "Jeel";
+        let age = 21;
+        let address = "Rajkot";
+        const country = "India";
+
+
+        // ===========================================
+        // Boolean Data Type
+        // ===========================================
+
+        let student = true;
+        let admin = false;
+
+
+        // ===========================================
+        // Conditional Statement (if...else)
+        // ===========================================
+
+        let AGE = 19;
+
+        if (AGE == 18) {
+            document.getElementById("ageMessage").innerText = "Welcome to the club";
+        } else {
+            document.getElementById("ageMessage").innerText = "Your age is under 18";
+        }
+
+
+        // ===========================================
+        // Undefined
+        // ===========================================
+
+        let abc;
+
+
+        // ===========================================
+        // Null
+        // ===========================================
+
+        let phone = null;
+
+
+        // ===========================================
+        // DOM Manipulation
+        // ===========================================
+
+        document.getElementById("message").innerText = "Jeel Jivani";
+
+
+        // ===========================================
+        // Console Output
+        // ===========================================
+
+        console.log("Jeel Jivani");
+        console.log(name, age, address);
+        console.log(country);
+        console.log(student);
+        console.log(admin);
+        console.log(abc);
+        console.log(phone);
+
+
+        // ===========================================
+        // typeof Operator
+        // ===========================================
+
+        console.log(typeof name);
+        console.log(typeof age);
+        console.log(typeof address);
+        console.log(typeof country);
+        console.log(typeof student);
+        console.log(typeof admin);
+        console.log(typeof abc);
+        console.log(typeof phone);
+
+    </script>
+
+</body>
+</html>

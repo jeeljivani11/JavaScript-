@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array FindIndex</title>
+</head>
+
+<body>
+    <h1 id="final"></h1>
+    <script>
+        // "જે Value હું શોધું છું, એ Arrayમાં કયા નંબરના સ્થાન (Index) પર છે?"
+        // findIndex() Condition પ્રમાણે પ્રથમ matching element નો Index (Position) આપે છે.
+
+        // ✅ Value નહીં આપે.
+        // ✅ Index આપે.
+        // ❌ જો કોઈ value ન મળે તો -1 આપે.
+        
+        let name = ["Jeel", "JJM", "Jivani"];
+        let result = name.findIndex(function (value) {
+            return value == "Jivani";
+        });
+        document.getElementById("final").innerText = "findIndex number : " + result; 
+    </script>
+</body>
+
+</html>

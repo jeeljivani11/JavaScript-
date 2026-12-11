@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>addEventListener</title>
+</head>
+
+<body>
+    
+
+    <h1 id="title">
+
+    </h1>
+    <h2 id="ch">Java Script</h2>
+
+    <p id="prg"> hii , i am jeel jiva and 21 years old man today i learn js methods ,this mathod name is
+        addEventListener</p>
+    <button id="btn"> Click me </button>
+    <button id="btn1"> Click me </button>
+
+
+        <select name="" id="cursor">
+            <option value="BCA">BCA</option>
+            <option value="MCA">MCA</option>
+            <option value="IMCA">IMCA</option>
+        </select>
+        <button id="btnc">cursor</button>
+
+
+
+    <script>
+        let button = document.getElementById("btn");
+        let button1 = document.getElementById("btn1");
+        let button2 = document.getElementById("cursor");
+
+        // button2 = document.getElementById
+        button2.addEventListener("change",function(){
+            alert(cursor.value);
+        });
+
+
+
+
+
+        // button1 = document.getElementById("btn1");
+        button1.addEventListener("mouseover",function(){
+            document.getElementById("btn1").style.backgroundColor="red";
+        });
+        button1.addEventListener("mouseout",function(){
+            document.getElementById("btn1").style.backgroundColor="white";
+        });
+
+        button.addEventListener("click", function () {
+            alert("are you Sure??");
+
+            document.getElementById("title").innerText = "WElcome to addEventListener Methods ";
+            document.getElementById("ch").innerText = "Laravel";
+
+            document.body.style.backgroundColor = "black";
+            document.body.style.color = "white";
+
+            document.getElementById("prg").style.display = "none";
+        });
+    </script>
+</body>
+
+</html>

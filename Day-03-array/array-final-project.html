@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array final project</title>
+</head>
+<body>
+    <!-- ✅ pop()
+    ✅ shift()
+    ✅ unshift()
+    ✅ splice()
+    ✅ slice()
+    ✅ sort()
+    ✅ reverse()
+    ✅ forEach()
+    ✅ map()
+    ✅ filter()
+    ✅ find()
+    ✅ findIndex()
+    ✅ includes()
+    ✅ join() 
+    ✅ push() -->
+
+    <script>
+        let name = ["Jeel","JJM","Jivani"];
+        let mark = [9,8,7,6,5,4,3,2,1];
+        
+        console.log("Oraginal Array :" + name);
+
+        // pop
+        name.pop();
+        console.log(name);
+
+        // push
+        name.push("ABC");
+        console.log(name);
+
+        // shift
+        name.shift();
+        console.log(name);
+
+        // unshift
+        name.unshift("Jeel");
+        console.log(name);
+
+        // splice
+        name.splice(0,1);
+        console.log(name);
+
+        // sort
+        mark.sort();
+        console.log(mark);
+
+        // reverse
+        mark.reverse();
+        console.log(mark);
+
+        // forEach
+        name.forEach(function(value){
+            console.log(value);
+        })
+        
+        // map
+        let result1=name.map(function(value){
+            // return value.toUpperCase();
+            return value + "Patel";
+        });
+        console.log(result1);
+        let result2= name.filter(function(value){
+            return value == "Jeel";
+        });
+        console.log(result2);
+        let result3 = mark.find(function(value){
+            return value >=5;
+        });
+        console.log(result3);
+        let result = name.findIndex(function(value){
+            return value == "Jeel";
+        });
+        console.log(result);
+        console.log(name.includes("Jeel"));
+        console.log(name.join(" - "));
+    </script>
+</body>
+</html>

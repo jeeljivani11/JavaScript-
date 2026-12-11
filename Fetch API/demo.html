@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Dashboard</title>
+</head>
+
+<body>
+    <h1>Product Dashboard</h1>
+    <button id="btn">Get Product</button>
+    <div id="content">
+
+    </div>
+
+    <script>
+        let btn = document.getElementById('btn');
+        let content = document.getElementById('content');
+
+        btn.addEventListener('click', function () {
+            fetch("https://dummyjson.com/products")
+                .then(function (response) {
+                    return response.json();
+                }).then(function (data) {
+                    console.log(data);
+                    content.innerText =
+                        'Product: ' + data.products[0].title +
+                        '\nPrice: $' + data.products[0].price +
+                        '\nRating: ' + data.products[0].rating +
+                        '--------------------------------------'+
+                        '\nProduct: ' + data.products[1].title +
+                        '\nPrice: $' + data.products[1].price +
+                        '\nRating: ' + data.products[1].rating +
+                        '--------------------------------------'+
+                        '\nProduct: ' + data.products[2].title +
+                        '\nPrice: $' + data.products[2].price +
+                        '\nRating: ' + data.products[2].rating +
+                        '--------------------------------------'
+                        ;
+                });
+        });
+    </script>
+</body>
+
+</html>

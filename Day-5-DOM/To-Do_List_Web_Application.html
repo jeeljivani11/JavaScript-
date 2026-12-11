@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #f4f6f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            width: 420px;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        .input-box {
+            display: flex;
+            gap: 10px;
+        }
+
+        input {
+            flex: 1;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            outline: none;
+            font-size: 16px;
+        }
+
+        input:focus {
+            border-color: #0d6efd;
+        }
+
+        #btn {
+            padding: 12px 18px;
+            background: #0d6efd;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        #btn:hover {
+            background: #0b5ed7;
+        }
+
+        ul {
+            margin-top: 20px;
+        }
+
+        li {
+            list-style: none;
+            background: #f8f9fa;
+            margin-bottom: 10px;
+            padding: 12px;
+            border-radius: 6px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        li button {
+            background: #dc3545;
+            color: white;
+            border: none;
+            padding: 8px 12px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        li button:hover {
+            background: #bb2d3b;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+
+        <h1>To-Do List</h1>
+
+        <div class="input-box">
+            <input type="text" id="task" placeholder="Enter Task">
+            <button id="btn" onclick="Action()">ADD</button>
+        </div>
+
+        <ul id="list"></ul>
+
+    </div>
+
+    </ul>
+    <script>
+        function Action() {
+
+            let tasks = document.getElementById("task").value;
+            if (tasks == "") {
+                alert("Please enter a valid task before adding it.");
+                return;
+            }
+
+            let li = document.createElement("li");
+            li.innerText = tasks;
+            document.getElementById("list").appendChild(li);
+
+            let deletebtn = document.createElement("button");
+            deletebtn.innerText = "Delete"
+
+            deletebtn.onclick = function () {
+                li.remove();
+            }
+            li.appendChild(deletebtn);
+            document.getElementById("list").appendChild(li);
+            document.getElementById("task").value = "";
+        }
+    </script>
+</body>
+
+</html>

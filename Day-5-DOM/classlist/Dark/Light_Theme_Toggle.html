@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- <link rel="stylesheet" href="style.css"> -->
+    <style>
+        body {
+            background: white;
+            color: black;
+            font-family: Arial;
+            text-align: center;
+            margin-top: 100px;
+            transition: 0.5s;
+        }
+
+        button {
+            padding: 12px 25px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+
+        .Dark {
+            background: #222;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        
+        <h1>
+            Dark / light Theme 
+        </h1>
+        <p>
+            Welcome to my javacript mini project 
+        </p>
+        <button id="btn" onclick="chnagetheme()">Dark Theme </button>
+    </div>
+    <script>
+        let btn = document.querySelector("#btn");
+        let body = document.querySelector("body");
+
+        function chnagetheme(){
+
+            body.classList.toggle("Dark");
+
+            if(body.classList.toString("Dark")){
+                btn.innertext="Dark Theme";
+            }
+            else{
+                btn.innertext="Light Theme ";
+            }
+        }
+    </script>
+</body>
+
+</html>

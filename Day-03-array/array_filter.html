@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Filter</title>
+</head>
+<body>
+    <h1 id="before"></h1>
+    <h1 id="final"></h1>
+    <script>
+        let mark = [65,78,32,43,20,67,89,99];
+
+        document.getElementById("before").innerText="Befor filter : " + mark;
+
+        let result=mark.filter(function(value){
+            return value >=50;
+        });
+
+        console.log(result);
+        document.getElementById("final").innerText=" After filter : " + result;
+    </script>
+</body>
+</html>

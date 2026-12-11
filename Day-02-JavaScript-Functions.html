@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Functions</title>
+</head>
+<body>
+    <h1 id="msg"></h1>
+    <h1 id="displayname"></h1>
+    <h1 id="std"></h1>
+    <script>
+        function demo(){
+            document.getElementById("msg").innerText="Jivani Jeel";
+            console.log("Jeel Jivani");
+        }
+        demo();
+
+
+        function displayname(name){
+            console.log(name);
+            document.getElementById("displayname").innerHTML="Welcome" + name;
+        }
+        displayname("kano");
+        
+
+        function student(name,age){
+            console.log(name);
+            console.log(age);
+            document.getElementById("std").innerText=name + age ;
+        }
+        student("jivani",19);
+    </script>
+</body>
+</html>

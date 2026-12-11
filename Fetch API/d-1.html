@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FEtch api</title>
+</head>
+<body>
+    <button id="btn">Your Button</button>
+    <button id="btn1"> Get Data</button>
+
+    <div id="content">
+
+    </div>
+
+    <script>
+        let btn = document.getElementById("btn");
+        let content = document.getElementById("content");
+
+        function getData(){
+            url = "js.text";
+            fetch(url).then((response)=>{
+                return response.text();
+            }).then((data)=>{
+                console.log(data);
+            })
+        }
+        getData()
+
+        function postData(){
+            url = "https://dummy.restapiexample.com/api/v1/create";
+            data = '{"name":"Jeel","salary":"123","age":"23"}';
+            prmt = {
+                method : 'post',
+                headers : {
+                    'Content-Type' : 'application/json'
+                },
+                body :data
+            }
+            fetch(url,prmt).then((response)=>{
+                return response.text();
+            }).then((data)=>{
+                console.log(data);
+            })
+        }
+        postData();
+    </script>
+</body>
+</html>

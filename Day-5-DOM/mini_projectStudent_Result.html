@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Result</title>
+</head>
+
+<body>
+    <h1>Student</h1>
+    Student name <input type="text" id="name">
+    <br><br>
+    HTML Marks <input type="number" id="HTML">
+    <br><br>
+    CSS Marks<input type="number" id="CSS">
+    <br><br>
+    JS Marks<input type="number" id="JS">
+    <br><br>
+    <button onclick="show()">Submit</button>
+    <br><br>
+
+    <fieldset>
+        <legend>Details</legend>
+        <h1 id="sname"></h1>
+        <h1 id="sHTML"></h1>
+        <h1 id="sCSS"></h1>
+        <h1 id="sJS"></h1>
+        <h1 id="Total"></h1>
+        <h1 id="Percentage"></h1>
+    </fieldset>
+
+    <script>
+        function show(){
+
+            let studentname = document.getElementById("name").value;
+            let studentHTML = Number(document.getElementById("HTML").value);
+            let studentCSS = Number(document.getElementById("CSS").value);
+            let studentJS = Number(document.getElementById("JS").value);
+            
+            let Total = studentHTML + studentCSS +studentJS;
+            let Percentage = (Total / 300) * 100;
+            
+            document.getElementById("sname").innerText="Student Name : " + studentname;
+            document.getElementById("sHTML").innerText="HTML  : " + studentHTML;
+            document.getElementById("sCSS").innerText="CSS : " + studentCSS;
+            document.getElementById("sJS").innerText="JS : " + studentJS;
+            document.getElementById("Total").innerText="Total : " + Total;
+            document.getElementById("Percentage").innerText="Percentage : " + Percentage;
+        }
+    </script>
+</body>
+
+</html>

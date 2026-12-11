@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array Map</title>
+</head>
+<body>
+    <h1 id="final"></h1>
+    <script>
+        // માનો તમારી પાસે 100 students છે.અને બધા students ને 5 grace marks આપવા છે.
+        let mark = [45,35,85,95,90,25];
+
+        let result=mark.map(function(value){
+            return value + 5;
+        });
+        console.log(result);
+        document.getElementById("final").innerText= "Add 5 mark:" +result;
+    </script>
+</body>
+</html>

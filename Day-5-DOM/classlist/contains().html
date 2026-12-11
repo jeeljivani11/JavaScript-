@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <style>
+        .dark{
+            background:black;
+            color:white;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1 id="box">Hello Jeel</h1>
+
+<button onclick="checkClass()">
+Check Class
+</button>
+
+</body>
+
+<script>
+
+function checkClass(){
+
+    let box = document.getElementById("box");
+
+    if(box.classList.contains("dark")){
+
+        alert("Dark Class Present");
+
+    }else{
+
+        alert("Dark Class Not Present");
+
+    }
+
+}
+
+</script>
+
+</html>

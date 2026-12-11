@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript Array</title>
+</head>
+<body>
+    <!-- <h1 id="arr"></h1> -->
+
+    <h2 id="before"></h2>
+    <h2 id="after"></h2>
+
+    <h2 id="a"></h2>
+    <h2 id="b"></h2>
+
+
+    <script>
+        // let fruits = ["Mango","Banana","Apple"];
+        // console.log("Befor : ");
+        // console.log(fruits);
+
+        // fruits[1] = "Apple";
+        // console.log("After : ");
+        // console.log(fruits);
+
+
+        // Array Create
+        let fruits = ["Mango", "Banana", "Apple"];
+
+        // Before Update
+        console.log("Before Update");
+        console.log(fruits);
+
+        document.getElementById("before").innerText =
+            "Before Update : " + fruits;
+
+        // Update Array Value
+        fruits[1] = "Orange";
+
+        // After Update
+        console.log("After Update");
+        console.log(fruits);
+
+        document.getElementById("after").innerText ="After Update : " + fruits;
+
+        let name = ["jeel","jivani"];
+
+        document.getElementById('a').innerText="Befor Update " + name;
+
+        name[0]="patel";
+        
+        document.getElementById("b").innerText="after update" + name;
+    </script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<style>
+
+.red{
+    background:red;
+    color:white;
+}
+
+.green{
+    background:green;
+    color:white;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1 id="box" class="red">
+Hello Jeel
+</h1>
+
+<button onclick="changeColor()">
+Replace
+</button>
+
+<script>
+
+function changeColor(){
+
+    let box = document.getElementById("box");
+
+    box.classList.replace("red","green");
+
+}
+
+</script>
+
+</body>
+
+</html>

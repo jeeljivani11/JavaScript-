@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>querySelector.html</title>
+</head>
+<body>
+    <!-- <h1 id="title"> Hello Js </h1>
+    <h1 class="title1"> Hello Js </h1> -->
+    <h1>Jeel</h1>
+    <p>Jeel Patel</p>
+    <button onclick="show()">
+        Submit
+    </button>
+    <script>
+        function show(){
+            // document.getElementById("title").innerText="Welcome jeel";
+            // document.querySelector("#title").innerHTML="Welcome Jeel By ID";  
+            // document.querySelector(".title1").innerHTML="Welcome Jeel By Class"; 
+            document.querySelector("h1").style.color="blue";
+            document.querySelector("p").innerText="Jeel Jivani";
+            document.querySelector("p").style.fontSize="56px";
+            document.querySelector("button").style.backgroundColor="black";
+            document.querySelector("button").style.color="white";
+        }
+    </script>
+</body>
+</html>
